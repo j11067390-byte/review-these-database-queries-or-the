@@ -28,6 +28,18 @@
       "created_at": "2026-12-18T13:32:49.758Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "42f5b379-2ca5-4f1e-b288-c553e80e66e6",
+      "role": "user",
+      "content": "Code un site de présentation (chaque secteur, les qualités, ect) d'une clinique,",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-18T13:34:21.438Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
