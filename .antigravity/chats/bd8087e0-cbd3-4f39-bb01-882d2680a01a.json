@@ -3,6 +3,31 @@
   "name": "Copie le texte",
   "createdAt": "2026-12-18T13:32:33.853Z",
   "filename": "bd8087e0-cbd3-4f39-bb01-882d2680a01a.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "9c3606dc-a623-45ee-bf81-f5d740b98813",
+      "role": "user",
+      "content": "I attached an image: .antigravity/uploads/photo-1797600734-e2e9a0ac.jpg.\n\nCopie le texte",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-18T13:32:38.129Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "6f492651-e3ed-4a86-bcad-6c5341b48864",
+      "role": "agent",
+      "content": "Voici le texte transcrit depuis l'image (tel qu'il apparaît, y compris les libellés tronqués par la largeur des colonnes) :\n\n```text\nCAISSIERS\n\nSource de vérification | Catégorie | Indicateurs\n\n2 | Ponctualité :\nMail | Rapport transmis avant 8h | 1\nCahier de présence | Prise de service avant 8h | 1\n\n3 | Tâches de secrétariat :\nResp. Hiérarchique | Edition de résultats, facture proforma, courrier | 1\nRegistres | Transmission de consignes, résultats, facture proforma, courri | 1\nMedica | Prise de RDV médicaux | 1\n\n2 | Traitement des assurances\nForum whatsapp | Demandes d'accord | 1\nResp. hiérarchique | Documentation | 1\n\n2 | Traitement des kits\nMedica | Finalisation | 1\nResp. hiérarchique | Exactitude | 1\n\n2 | Gestion de la caisse\nMedica (Délai de facturation | Respect des procédures : prescription, facturation, normalisat | 1\nResp. hiérarchique | Justesse du point financier/trésorerie | 1\n\n3 | Gestion du stock\nMedica | Nombre de produits en rupture | 1\nResp. hiérarchique | Nombre de jours de rupture | 1\nResp. hiérarchique | Exactitude des inventaires | 1\n\n46%\nResp. hiérarch | 6\nMedica | 3\nMail | 1\nCahier de prés | 1\nRegistres | 1\nForum whatsa | 1\n\nMAGASINIER\n\nSource de vérification | Catégorie | Indicateurs\n\n8 | Gestion du stock\nMedica | Nombre de produits en rupture >10% | 1\nResp. hiérarchique | Nombre de jours de rupture > stock sécu | 1\nResp. hiérarchique | Exactitude des inventaires | 1\nResp. hiérarchique | Délai de livraison <=48h | 1\n```\n\n*(Note : la ligne tout en bas de l'image sous `Délai de livraison <=48h` est coupée et illisible.)*",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "9c3606dc-a623-45ee-bf81-f5d740b98813",
+      "created_at": "2026-12-18T13:32:49.758Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    }
+  ]
 }
