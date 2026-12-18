@@ -4,5 +4,18 @@
   "createdAt": "2026-12-18T13:26:07.753Z",
   "filename": "e67ab430-8669-436c-9be3-17884177f0c8.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "01bb8980-50d5-40ca-840a-cce8423302ab",
+      "role": "user",
+      "content": "Review these database queries (or the code that runs them) and optimize for correctness and performance:\n\n1. Point out N+1 queries, missing indexes, or unnecessary data fetched\n2. Suggest specific index(es) and query changes (with example SQL or ORM code)\n3. Note any transaction boundaries or locking concerns\n4. If applicable, suggest caching or read-model strategies\n\nKeep the same behavior; only improve efficiency and safety.",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-18T13:28:22.036Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
